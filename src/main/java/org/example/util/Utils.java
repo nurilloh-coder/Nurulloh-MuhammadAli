@@ -1,4 +1,4 @@
-package org.example.Util;
+package org.example.util;
 
 import org.example.entity.User;
 
@@ -9,6 +9,5 @@ public interface Utils {
     Scanner intScanner = new Scanner(System.in);
     Scanner strScanner = new Scanner(System.in);
     Connection connection = null;
-    User currentUser = null;
 
 }

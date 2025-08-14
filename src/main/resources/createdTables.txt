@@ -15,5 +15,7 @@ create table category(
 create table expense(
     id serial primary key ,
     category_id int ,
+    price numeric,
+    reason varchar(100),
     foreign key (category_id) references category(id)
-)
+);

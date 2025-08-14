@@ -11,6 +11,5 @@ import java.util.List;
 public class Category {
     private int id;
     private String name;
-    private List<Expense> expenses= new ArrayList<Expense>();
-
+    private List<Expense> expenses= new ArrayList<>();
 }

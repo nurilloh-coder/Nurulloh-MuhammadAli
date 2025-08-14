@@ -11,3 +11,5 @@ public class User {
     private String password;
     private List<Category> categories= new ArrayList<Category>();
 }
+
+
